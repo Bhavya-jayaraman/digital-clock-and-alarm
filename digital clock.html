@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>digital clock</title>
+    <link rel="stylesheet" href="digital clock.css">
+</head>
+<body>
+    <div class="container">
+    <div class="scon">
+    <div class="time" id="timing">00:00:00</div>
+    <div class="input"><input type="time" id="alarmtime"></div> 
+    <div class="one"><button onclick="setting_alarm()" id="alarm">Set Alarm</button></div>
+    <div id="alarmstatus"></div>
+    <div class="two"><button onclick="color_change()" class="btn2">Dark/Light</button></div>
+    </div>
+    </div>
+    <audio id="alarmsound" src="loudest_alarm.mp3"></audio>
+    <script src="digital clock.js"></script>
+</body>
+</html>

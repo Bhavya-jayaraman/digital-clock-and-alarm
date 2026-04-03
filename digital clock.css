@@ -1,0 +1,66 @@
+.container{
+    height:250px;
+    width:320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:whitesmoke;
+    color: black;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+input{
+    width: 200px;
+    height: 30px;
+}
+#alarm{
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: rgb(83, 179, 83);
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: none;
+
+}
+.scon{
+    text-align: center;
+    width: 100%;
+}
+.btn2{
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+    background-color:rgb(81, 81, 221) ;
+    border: none;
+}
+body{
+    background-color: white;
+    color: black;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+    
+}
+.dark{
+    background-color: black;
+    color: white;
+}
+.dark .container{
+    background: rgb(29, 27, 27);
+    color: white;
+}
+.time{
+    font-size: 45px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#alarmstatus{
+    margin-top: 8px;
+    font-weight: 500;
+    text-align: center;
+    display: none;
+}
